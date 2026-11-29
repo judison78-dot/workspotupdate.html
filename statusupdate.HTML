@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkSpot</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+  <main class="mobile-screen">
+    
+    
+    <header class="app-header">
+      <a href="#" class="brand-logo">WorkSpot</a>
+    </header>
+
+    
+    <div class="content-body">
+      <h1 class="page-title">Update status</h1>
+
+      <form class="status-form" action="#" method="POST">
+        
+        
+        <fieldset class="form-group">
+          <legend class="group-label">Electricity</legend>
+          <div class="pill-group">
+            <label class="pill-option">
+              <input type="radio" name="electricity" value="stable" checked>
+              <span>Stable</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="electricity" value="generator">
+              <span>Generator</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="electricity" value="outage">
+              <span>Outage</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Internet Section -->
+        <fieldset class="form-group">
+          <legend class="group-label">Internet</legend>
+          <div class="pill-group">
+            <label class="pill-option">
+              <input type="radio" name="internet" value="fast" checked>
+              <span>Fast</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="internet" value="slow">
+              <span>Slow</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="internet" value="down">
+              <span>Down</span>
+            </label>
+          </div>
+        </fieldset>
+
+        
+        <div class="form-group">
+          <label class="group-label" id="seats-label">Available seats</label>
+          <div class="stepper-container" role="group" aria-labelledby="seats-label">
+            <button type="button" class="stepper-btn" aria-label="Decrease available seats">
+              &minus;
+            </button>
+            <span class="seat-count">12</span>
+            <button type="button" class="stepper-btn" aria-label="Increase available seats">
+              +
+            </button>
+            <span class="seat-total">of 30</span>
+          </div>
+        </div>
+
+        
+        <fieldset class="form-group">
+          <legend class="group-label">Noise level</legend>
+          <div class="pill-group">
+            <label class="pill-option">
+              <input type="radio" name="noise" value="quiet" checked>
+              <span>Quiet</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="noise" value="moderate">
+              <span>Moderate</span>
+            </label>
+            <label class="pill-option">
+              <input type="radio" name="noise" value="lively">
+              <span>Lively</span>
+            </label>
+          </div>
+        </fieldset>
+
+        
+        <p class="last-updated">Last updated 12 min ago</p>
+
+        
+        <button type="submit" class="btn-primary">Save status</button>
+
+      </form>
+<body>
+</body>
+</html>
